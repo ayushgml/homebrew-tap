@@ -1,8 +1,8 @@
 class Cellscreen < Formula
   desc "In silico perturbation screens with CellGemma E4B on Apple MLX or vLLM"
   homepage "https://github.com/ayushgml/cellscreen"
-  url "https://files.pythonhosted.org/packages/32/c6/5b86993c7d73b43ef4a41b0d60820880e84574f46ceb95ca81000c83b832/cellscreen-0.3.0.tar.gz"
-  sha256 "cb75a236639854fc0a2c6d4c6506e90bc8bef2146858b1564199d2ccc016d3d4"
+  url "https://files.pythonhosted.org/packages/b5/99/dabe8b930e3653f9f1cacbf6157b79be2e1b99a683bf1f2721bbda122d61/cellscreen-0.4.0.tar.gz"
+  sha256 "ac3d2d0e1f63ee06f75be2f28e8060f5aa5283afa2edb94ed3466a48083bd8aa"
   license "Apache-2.0"
 
   depends_on "python@3.12"
