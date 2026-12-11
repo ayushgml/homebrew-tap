@@ -1,8 +1,8 @@
 class Cellscreen < Formula
   desc "In silico perturbation screens with CellGemma E4B on Apple MLX or vLLM"
   homepage "https://github.com/ayushgml/cellscreen"
-  url "https://files.pythonhosted.org/packages/c4/2e/3d3920ca5213b3404b7b8e4c7b55723001ee4a63799efe663ffe17474321/cellscreen-0.5.0.tar.gz"
-  sha256 "f79b124f19253d40ff06e24adf91b819bd55e6dacee2b57620a6432c9d555854"
+  url "https://files.pythonhosted.org/packages/05/b5/5e51e08a859a6f94de4842b96e2db278f619b6a68d1750134ccb5d884e70/cellscreen-0.6.0.tar.gz"
+  sha256 "ab803f1c279f16c381e27753077e7882a894bfe3af3415e9e7d20e79a5b882b2"
   license "Apache-2.0"
 
   depends_on "python@3.12"
@@ -22,5 +22,6 @@ class Cellscreen < Formula
   test do
     assert_match "cellscreen #{version}", shell_output("#{bin}/cellscreen version")
     assert_match "tahoe", shell_output("#{bin}/cellscreen examples")
+    assert_match "BT-474", shell_output("#{bin}/cellscreen learn --cancer breast --drug paclitaxel")
   end
 end
